@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mint-50:  #eef6f1;
+  --color-mint-100: #d8ebe0;
+  --color-mint-200: #b6d8c4;  /* deeper mint — page header bands */
+  --color-mint-300: #8fc3a5;
+  --color-mint-600: #2f7a55;  /* primary actions */
+  --color-mint-700: #235d41;
+
+  --color-ink:      #101418;
+  --color-ink-soft: #4a5560;
+  --color-paper:    #fcfbf8;
+  --color-line:     #e4e6e3;
+
+  --font-sans: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+}
+
+body { background: var(--color-paper); color: var(--color-ink); }
